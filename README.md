@@ -37,7 +37,7 @@ python scripts/train_semi.py --help
 
 ## Quick start
 
-Existing scripts using the original `athena` package and previously released checkpoints remain compatible. New scripts should use `forseti`.
+Update older scripts to use `forseti` for imports and CLI commands. Import the model class with `from forseti.model import Forseti`. Previously released checkpoints can be used directly.
 
 The repository includes a FORSETI inference checkpoint at [`weights/last.pt`](weights/last.pt), tracked with Git LFS (about 80 MiB). After cloning the repository, run the following from the repository root with Git LFS installed:
 
