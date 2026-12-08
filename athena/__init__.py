@@ -1,1 +1,1 @@
-"""ATHENA CT-based pCR prediction."""
+"""Compatibility package for callers using the original ATHENA name."""
